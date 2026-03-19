@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// This makes the site work on BOTH GitHub and Netlify automatically
+// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: './', 
+  base: '/INTERACTIVE-LOGIN-DASHBOARD-LA3.2/'
 })
